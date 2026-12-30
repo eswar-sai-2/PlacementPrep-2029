@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-950: #050c16;
+  --color-navy-900: #07111f;
+  --color-navy-850: #0b1829;
+  --color-navy-800: #0f2036;
+  --color-navy-750: #142944;
+  --color-navy-700: #1c324f;
+  --color-navy-600: #29466b;
+
+  --color-teal-300: #5eead4;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-cyan-400: #22d3ee;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #07111f;
+  color: #f8fafc;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  border-color: #1c324f;
+}
+
+/* Refined dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07111f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c324f;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #29466b;
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #2dd4bf;
+  outline-offset: 2px;
+}
+
+.notes-editor-content .tiptap {
+  min-height: 16rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.notes-editor-content .tiptap > * + * {
+  margin-top: 0.75rem;
+}
+
+.notes-editor-content .tiptap h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.notes-editor-content .tiptap h2 {
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.notes-editor-content .tiptap h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.notes-editor-content .tiptap ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.notes-editor-content .tiptap ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+
+.notes-editor-content .tiptap blockquote {
+  border-left: 3px solid #2dd4bf;
+  color: #a3b4c9;
+  padding-left: 1rem;
+}
+
+.notes-editor-content .tiptap pre {
+  overflow-x: auto;
+  border: 1px solid #29466b;
+  border-radius: 0.75rem;
+  background: #07111f;
+  padding: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.notes-editor-content .tiptap code {
+  border-radius: 0.25rem;
+  background: #142944;
+  padding: 0.125rem 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+.notes-editor-content .tiptap pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.notes-editor-content .tiptap img {
+  max-width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
